@@ -1,0 +1,21 @@
+OrderID,Date,Product,Category,City,Quantity,Price
+1001,01-12-2026,Mobile Charger,Electronics,Delhi,2,499
+1002,01-12-2026,Notebook,Stationery,Bareilly,5,120
+1003,02-12-2026,Water Bottle,Kitchen,Mumbai,3,299
+1004,02-12-2026,Mobile Charger,Electronics,Delhi,1,499
+1005,03-12-2026,Pen Set,Stationery,Lucknow,10,199
+1006,03-12-2026,Headphones,electronics,Delhi,2,999
+1007,04-12-2026,Notebook,Stationery,Bareilly,,120
+1008,04-12-2026,Water Bottle,Kitchen,Mumbai,4,299
+,,,,,,
+,,,,,,
+1011,06-12-2026,Headphones,Electronics,Mumbai,1,999
+1012,06-12-2026,Notebook,Stationery,Lucknow,8,120
+1013,07-12-2026,Water Bottle,Kitchen,Delhi,2,299
+1014,07-12-2026,Mobile Charger,Electronics,Bareilly,4,499
+1015,08-12-2026,Pen Set,Stationery,Mumbai,5,199
+,,,,,,
+1017,09-12-2026,Notebook,Stationery,Delhi,7,120
+1018,09-12-2026,Water Bottle,Kitchen,Lucknow,3,299
+1019,10-12-2026,Mobile Charger,Electronics,Mumbai,2,499
+1020,10-12-2026,Headphones,Electronics,Bareilly,3,999
